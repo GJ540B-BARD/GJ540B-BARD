@@ -67,7 +67,7 @@
       </p>
       <p>
         <b>Systems thinking:</b> planning how all the parts of a project work together, from the first
-        idea to the finished product.
+        idea to the    finished product.
       </p>
     </td>
   </tr>

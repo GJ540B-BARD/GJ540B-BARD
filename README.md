@@ -28,24 +28,3 @@
     </td>
   </tr>
 </table>
-
----
-
-## contribution graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GJ540B-BARD&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&title_color=58a6ff" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/GJ540B-BARD" width="95%" />
-</div>
-
----
-
-## stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GJ540B-BARD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GJ540B-BARD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</div>

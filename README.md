@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/assets/banner.png" alt="GJ504B - Web Design Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/assets/banner.jpg.jpg" alt="banner" width="100%" />
 
 </div>
 
@@ -49,11 +49,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=GJ540B-BARD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GJ540B-BARD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </div>
-
----
-
-## pinned
-
-<a href="https://github.com/GJ540B-BARD/REPO-NAME-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GJ540B-BARD&repo=REPO-NAME-1&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" /></a>
-<a href="https://github.com/GJ540B-BARD/REPO-NAME-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GJ540B-BARD&repo=REPO-NAME-2&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" /></a>
-<a href="https://github.com/GJ540B-BARD/REPO-NAME-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GJ540B-BARD&repo=REPO-NAME-3&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" /></a>

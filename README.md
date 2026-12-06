@@ -8,11 +8,13 @@
 
 ## core skills
 
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <b>Web &amp; design</b>
-      <br><br>
+      <br>
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/banner.jpg.jpg&w=100&h=1&fit=contain&cbg=0000&output=png" width="520" height="1" alt="" />
+      <br>
       <div align="center">
         <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,astro,tailwind,nodejs,bun,figma,flutter&perline=6" />
       </div>
@@ -25,9 +27,11 @@
         <li><b>mobile:</b> Flutter</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
+    <td valign="top">
       <b>Languages &amp; everyday tools</b>
-      <br><br>
+      <br>
+      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/banner.jpg.jpg&w=100&h=1&fit=contain&cbg=0000&output=png" width="520" height="1" alt="" />
+      <br>
       <div align="center">
         <img src="https://skillicons.dev/icons?i=python,cpp,cs,java,kotlin,elixir,latex,vscode,neovim,git,github,notion&perline=6" />
       </div>

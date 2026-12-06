@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://wsrv.nl/?url=raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/banner.jpg.jpg&w=1600&h=635&fit=cover&a=attention" alt="banner" width="100%" />
+<img src="https://raw.githubusercontent.com/GJ540B-BARD/GJ540B-BARD/main/banner.jpg.jpg" alt="banner" width="100%" />
 
 </div>
 

@@ -11,20 +11,33 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Web &amp; design</b><br>
-      This is where most of my experience is. I use these to plan, style and build websites, from the first layout in Figma to the finished, interactive page in the browser.
+      <b>Web &amp; design</b>
       <br><br>
       <div align="center">
         <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,astro,tailwind,nodejs,bun,figma,flutter&perline=6" />
       </div>
+      <br>
+      <ul>
+        <li><b>languages:</b> HTML · CSS · JavaScript · TypeScript</li>
+        <li><b>frontend:</b> React · Vue · Astro · Tailwind CSS</li>
+        <li><b>backend:</b> Node.js · Bun</li>
+        <li><b>design:</b> Figma · layout · typography · color</li>
+        <li><b>mobile:</b> Flutter</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <b>Languages &amp; everyday tools</b><br>
-      These come from my Information Technology studies and my daily workflow. I'm still improving with many of them, and I keep practicing so each one gets stronger project by project.
+      <b>Languages &amp; everyday tools</b>
       <br><br>
       <div align="center">
         <img src="https://skillicons.dev/icons?i=python,cpp,cs,java,kotlin,elixir,latex,vscode,neovim,git,github,notion&perline=6" />
       </div>
+      <br>
+      <ul>
+        <li><b>languages:</b> Python · C++ · C# · Java · Kotlin · Elixir</li>
+        <li><b>editors:</b> VS Code · Neovim</li>
+        <li><b>version control:</b> Git · GitHub</li>
+        <li><b>docs &amp; notes:</b> LaTeX · Notion</li>
+      </ul>
     </td>
   </tr>
 </table>

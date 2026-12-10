@@ -6,7 +6,7 @@
 
 ---
 
-## core skills
+## CORE SKILLS
 
 <table>
   <tr>
